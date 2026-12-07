@@ -3,6 +3,13 @@ Cybozu CrossSync
 
 2つのサイボウズ製品のスケジュールを同期
 
+お知らせ
+-------
+* <span style="font-size: large; font-weight: bold;">現在、Release ページでのインストーラーの提供は行っていません。</span>
+  * <span style="font-size: large; font-weight: bold;">ご自身の責任でビルドし、使用してください。</span>
+* <span style="font-size: large; font-weight: bold;">現在、動作確認、および動作保証はしていません。</span>
+* <span style="font-size: large; font-weight: bold;">サイボウズ、およびサイボウズ・ラボでは問い合わせに対応していません。</span>
+
 概要
 ----
 Cybozu CrossSync は2つのサイボウズ製品のスケジュールをバックグラウンドで同期します。スケジュールの同期にはサイボウズの連携APIを使用します。サーバーマシンにではなく、 **クライアントのPCにインストール** します。
@@ -29,20 +36,15 @@ Cybozu CrossSync は2つのサイボウズ製品のスケジュールをバッ�
   * Garoon(R) on [cybozu.com](https://www.cybozu.com/)
 
 ### クライアント側
+* Windows10, 11
 * .NET Framework 4.5
-
-動作確認済みOS
---------------
-### クライアント側
-* Windows 10
 
 インストール
 ------------
 サーバーマシンではなく、 **クライアントのPCにインストール** します。
 
-1. **[Releases](https://github.com/hatashinya/cybozu-crosssync/releases)** ページからインストーラー（ **CrossSync-1.0.*.msi** ）をダウンロードします。
-2. ダウンロードしたインストーラーをダブルクリックして起動します。
-3. インストーラーにしたがって、以下の項目を指定します。
+1. ビルドしたインストーラーをダブルクリックして起動します。
+2. インストーラーにしたがって、以下の項目を指定します。
    * インストール場所
    * スタートアップフォルダにショートカット入れるかどうか
    * インストール完了時にアプリケーションを起動するかどうか
