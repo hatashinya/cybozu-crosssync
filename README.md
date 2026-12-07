@@ -5,10 +5,10 @@ Cybozu CrossSync
 
 お知らせ
 -------
-* <span style="font-size: large; font-weight: bold;">現在、Release ページでのインストーラーの提供は行っていません。</span>
-  * <span style="font-size: large; font-weight: bold;">ご自身の責任でビルドし、使用してください。</span>
-* <span style="font-size: large; font-weight: bold;">現在、動作確認、および動作保証はしていません。</span>
-* <span style="font-size: large; font-weight: bold;">サイボウズ、およびサイボウズ・ラボでは問い合わせに対応していません。</span>
+* **現在、Release ページでのインストーラーの提供は行っていません。**
+  * **ご自身の責任でビルドし、使用してください。**
+* **現在、動作確認、および動作保証はしていません。**
+* **サイボウズ、およびサイボウズ・ラボでは問い合わせに対応していません。**
 
 概要
 ----
